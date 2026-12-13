@@ -1,0 +1,3 @@
+model:
+  provider: openrouter
+  default: meta/muse-ember-1.1:free
