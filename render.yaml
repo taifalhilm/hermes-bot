@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: hermes-bot
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_ALLOWED_USERS
+        value: "138992263"
+      - key: TELEGRAM_HOME_CHANNEL
+        value: "138992263"
